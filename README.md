@@ -8,6 +8,8 @@ A Business Process Management (BPM) web application designed to digitize manual,
 ## Deliverables & Artifacts
 | Artifact | File | Description |
 | :--- | :--- | :--- |
+| **Business Requirements (BRD)** | [brd.pdf](./brd.pdf) | Business problem analysis (`P01–P08`), stakeholder roles, and As-Is/To-Be workflows |
+| **Software Requirements (SRS)** | [srs.pdf](./srs.pdf) | Functional (`FR01–FR19`) & non-functional requirements, system architecture, and solution options |
 | **User Stories** | [user-stories.md](./user-stories.md) | Agile user stories with acceptance criteria |
 | **Use Cases** | [use-cases.md](./use-cases.md) | Detailed use case specifications & RACI matrix |
 | **Process Flow** | [bpmn-swimlane.png](./bpmn-swimlane.png) | BPMN 2.0 swimlane diagram (created in Draw.io) |
